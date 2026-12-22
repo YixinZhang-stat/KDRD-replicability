@@ -4,8 +4,7 @@
 
 How much overlap should we expect between the discoveries of two independent studies? **Kernel Density-based Replicability of Discovery (KDRD)** estimates that overlap from the signed Z statistics of one reference study. A shared discovery must reach the two-sided significance threshold in both studies with the same sign.
 
-This R example accompanies [Jiao et al. (2026)](https://doi.org/10.64898/2026.11.03.763861). It uses simulated summary statistics only. It contains no UK Biobank data and does not reproduce the full cohort analyses.
-
+This R example accompanies [Jiao et al. (2026)](https://doi.org/10.64898/2026.11.03.763861). It uses simulated summary statistics only. 
 ## Quick start
 
 Open R in the repository root. Install [limma](https://bioconductor.org/packages/limma/) once if needed.
@@ -27,15 +26,6 @@ source("R/KDRD_SZ.R")
 
 The reference sample size is 100 participants. The input contains **1,000 tests**. The Bonferroni threshold is 0.05 / 1,000 = 0.00005 per test, the absolute Z cutoff is 4.055627, and the estimated null proportion is 0.607081.
 
-| Design | Study 1 | Study 2 | Estimated KDRD |
-|:--|--:|--:|--:|
-| Both at the reference size | 100 | 100 | 0.290064 |
-| Enlarge study 2 only | 100 | 200 | 0.312682 |
-| Enlarge both studies | 200 | 200 | 0.545675 |
-
-![KDRD rises from 0.290 to 0.546 when both studies double in size. With study 1 fixed at 100, the curve peaks near 150 and then falls.](figures/sample_sizes.png)
-
-In this example, making only study 2 larger eventually lowers KDRD. Study 2 gains discoveries faster than the two studies gain shared discoveries. This can happen because the denominator counts discoveries in **both** studies.
 
 ## Use your own statistics
 
@@ -64,19 +54,6 @@ $$
 $$
 
 The calculation mixes a theoretical standard normal null with Gaussian kernels centered on the observed Z statistics. Each kernel has unit variance. For study $j$, its center is multiplied by $\sqrt{n_j/n_{\mathrm{ref}}}$. This projection assumes comparable study designs, stable effects, standard errors proportional to $1/\sqrt{n}$ and independent sampling errors conditional on the effect. The result describes the discovery sets as a whole. It does not give a replication probability for an individual association.
-
-## Reproduce the example
-
-[The CSV](data/z_scores.csv) contains 600 draws from N(0, 1), 200 from N(−2, 1) and 200 from N(2, 1), with seed 123456. The example estimates the null proportion without using the component labels. The following commands regenerate the CSV and plot and run the checks from the repository root.
-
-```sh
-Rscript --vanilla R/simulate.R
-Rscript --vanilla R/KDRD_SZ.R
-Rscript --vanilla R/plot_example.R
-Rscript --vanilla tests/test_kdrd.R
-```
-
-The reference output was checked with R 4.5.0 and limma 3.62.2 and 4.0.1. [The implementation](R/kdrd.R) also provides `ROD.all.pi0(c, z, pi0)` and `ROD.all.rs.pi0(c, z, r, s, pi0)` for users working directly with the Z cutoff and square-root sample size ratios.
 
 ## Citation
 
