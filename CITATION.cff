@@ -3,6 +3,7 @@ message: Please cite this software and the accompanying bioRxiv preprint if you 
 type: software
 title: 'KDRD: R examples for estimating discovery replicability from a single study'
 version: 1.0.0
+date-released: "2026-12-22"
 doi: 10.5281/zenodo.25518310
 authors:
 - family-names: Jiao
