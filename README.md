@@ -1,5 +1,7 @@
 # KDRD — estimating discovery replicability from a single study
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25518310.svg)](https://doi.org/10.5281/zenodo.25518310)
+
 How much overlap should we expect between the discoveries of two independent studies? **Kernel Density-based Replicability of Discovery (KDRD)** estimates that overlap from the signed Z statistics of one reference study. A shared discovery must reach the two-sided significance threshold in both studies with the same sign.
 
 This R example accompanies [Jiao et al. (2026)](https://doi.org/10.64898/2026.11.03.763861). It uses simulated summary statistics only. It contains no UK Biobank data and does not reproduce the full cohort analyses.
@@ -84,7 +86,7 @@ Zeyu Jiao, Yixin Zhang, Jujiao Kang, Liang Ma, Yawen Yang, Wei Zhao, Jianfeng Fe
 
 **Software**
 
-Jiao Z, Zhang Y, Kang J, Ma L, Yang Y, Zhao W, Feng J, Lai Y. *KDRD: R examples for estimating discovery replicability from a single study*, version 1.0.0. See [CITATION.cff](CITATION.cff).
+Jiao Z, Zhang Y, Kang J, Ma L, Yang Y, Zhao W, Feng J, Lai Y. *KDRD: R examples for estimating discovery replicability from a single study* (Version 1.0.0) [Computer software]. Zenodo. [10.5281/zenodo.25518310](https://doi.org/10.5281/zenodo.25518310). See [CITATION.cff](CITATION.cff).
 
 ## License
 
