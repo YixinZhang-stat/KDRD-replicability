@@ -53,7 +53,7 @@ $$
 \mathrm{KDRD} = \frac{2M}{D_1+D_2}.
 $$
 
-The calculation mixes a theoretical standard normal null with Gaussian kernels centered on the observed Z statistics. Each kernel has unit variance. For study $j$, its center is multiplied by $\sqrt{n_j/n_{\mathrm{ref}}}$. This projection assumes comparable study designs, stable effects, standard errors proportional to $1/\sqrt{n}$ and independent sampling errors conditional on the effect. The result describes the discovery sets as a whole. It does not give a replication probability for an individual association.
+The calculation mixes a theoretical standard normal null with Gaussian kernels centered on the observed Z statistics. Each kernel has unit variance.
 
 ## Citation
 
@@ -63,7 +63,7 @@ Zeyu Jiao, Yixin Zhang, Jujiao Kang, Liang Ma, Yawen Yang, Wei Zhao, Jianfeng Fe
 
 **Software**
 
-Jiao Z, Zhang Y, Kang J, Ma L, Yang Y, Zhao W, Feng J, Lai Y. *KDRD: R examples for estimating discovery replicability from a single study* (Version 1.0.0) [Computer software]. Zenodo. [10.5281/zenodo.25518310](https://doi.org/10.5281/zenodo.25518310). See [CITATION.cff](CITATION.cff).
+Jiao Z, Zhang Y, Kang J, Ma L, Yang Y, Zhao W, Feng J, Lai Y. *KDRD: R examples for estimating discovery replicability from a single study* (Version 1.0.0). Zenodo. [10.5281/zenodo.25518310](https://doi.org/10.5281/zenodo.25518310). 
 
 ## License
 
