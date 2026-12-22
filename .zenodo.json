@@ -1,0 +1,50 @@
+{
+  "title": "KDRD: R examples for estimating discovery replicability from a single study",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Jiao, Zeyu"
+    },
+    {
+      "name": "Zhang, Yixin"
+    },
+    {
+      "name": "Kang, Jujiao"
+    },
+    {
+      "name": "Ma, Liang"
+    },
+    {
+      "name": "Yang, Yawen"
+    },
+    {
+      "name": "Zhao, Wei"
+    },
+    {
+      "name": "Feng, Jianfeng"
+    },
+    {
+      "name": "Lai, Yinglei"
+    }
+  ],
+  "description": "<p>This R example estimates Kernel Density-based Replicability of Discovery (KDRD) from 1,000 simulated Z statistics. It compares two independent studies at the reference sample size, with only the second study enlarged, and with both studies enlarged. The software includes reusable functions, simulated inputs, a sample size plot and numerical tests. It contains no participant data.</p><p>Method: <a href=\"https://doi.org/10.64898/2026.11.03.763861\">KDRD: assessing discovery replicability based on summary association statistics from a single study</a> (bioRxiv, 2026).</p>",
+  "keywords": [
+    "KDRD",
+    "discovery replicability",
+    "summary statistics",
+    "sample size",
+    "Gaussian kernels",
+    "R"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.64898/2026.11.03.763861",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

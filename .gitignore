@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+*.Rproj
+.DS_Store
+Thumbs.db
+*.dll
+*.so
+*.o
+Rplots.pdf

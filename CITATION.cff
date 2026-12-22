@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: Please cite this software and the accompanying bioRxiv preprint if you use KDRD.
+type: software
+title: 'KDRD: R examples for estimating discovery replicability from a single study'
+version: 1.0.0
+authors:
+- family-names: Jiao
+  given-names: Zeyu
+- family-names: Zhang
+  given-names: Yixin
+- family-names: Kang
+  given-names: Jujiao
+- family-names: Ma
+  given-names: Liang
+- family-names: Yang
+  given-names: Yawen
+- family-names: Zhao
+  given-names: Wei
+- family-names: Feng
+  given-names: Jianfeng
+- family-names: Lai
+  given-names: Yinglei
+repository-code: https://github.com/YixinZhang-stat/KDRD-replicability
+license: MIT
+abstract: This R example estimates Kernel Density-based Replicability of Discovery (KDRD) from
+  1,000 simulated Z statistics. It compares two independent studies at the reference sample
+  size, with only the second study enlarged, and with both studies enlarged. The software includes
+  reusable functions, simulated inputs, a sample size plot and numerical tests. It contains
+  no participant data.
+keywords:
+- KDRD
+- discovery replicability
+- summary statistics
+- sample size
+- Gaussian kernels
+- R
+references:
+- type: article
+  title: 'KDRD: assessing discovery replicability based on summary association statistics from
+    a single study'
+  authors:
+  - family-names: Jiao
+    given-names: Zeyu
+  - family-names: Zhang
+    given-names: Yixin
+  - family-names: Kang
+    given-names: Jujiao
+  - family-names: Ma
+    given-names: Liang
+  - family-names: Yang
+    given-names: Yawen
+  - family-names: Zhao
+    given-names: Wei
+  - family-names: Feng
+    given-names: Jianfeng
+  - family-names: Lai
+    given-names: Yinglei
+  journal: bioRxiv
+  year: 2026
+  doi: 10.64898/2026.11.03.763861
+  url: https://www.biorxiv.org/content/10.64898/2026.11.03.763861v1
